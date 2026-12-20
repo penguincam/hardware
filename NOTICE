@@ -1,0 +1,24 @@
+hardware: open hardware designs for a camera enclosure
+Copyright (c) 2026 Jess Sullivan
+
+The designs and documentation in this repository describe Open Hardware
+and are licensed under the CERN-OHL-W v2. You may redistribute and modify
+them and make products using them under the terms of the CERN-OHL-W v2
+(LICENSE-CERN-OHL-W-2.0.txt, and https://ohwr.org/cern_ohl_w_v2.txt).
+
+They are distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF
+MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR
+PURPOSE. Please see the CERN-OHL-W v2 for applicable conditions.
+
+Source Location: https://github.com/penguincam/hardware
+
+As per CERN-OHL-W v2 section 4.1, should you make a product based on this
+source, you must where practicable keep the Source Location visible on the
+outside of the enclosure. Where that is not practicable, put it on the
+packaging and in the documentation that goes with the product.
+
+The tool code (see docs/LICENSING.md) is licensed under the GNU General
+Public License, version 3 or any later version, in LICENSE.
+
+Third-party products named in docs/BOM.md and third-party documents listed
+in third_party/SOURCES.md are not covered by these licences.

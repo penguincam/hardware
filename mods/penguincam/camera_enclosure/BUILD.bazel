@@ -1,0 +1,42 @@
+load("//tools/bazel:defs.bzl", "bed_fit_test", "cad_part", "metadata_test", "pytest_test")
+
+# Body: STEP, binary STL, 3MF and a report. committed_stl adds camera_enclosure_test, which
+# compares the built STL with the committed one (volume and bounding box).
+# just export-print mods/penguincam/camera_enclosure u1 copies the outputs into CAD/, STLs/ and 3MF/.
+cad_part(
+    name = "camera_enclosure",
+    src = "CAD/camera_enclosure.py",
+    committed_stl = "STLs/camera_enclosure.stl",
+    data = ["//tools/fab:lib"],
+    material = "asa",
+    params = "params.json",
+)
+
+bed_fit_test(
+    name = "bed_fit_test",
+    printers = [
+        "u1",
+        "sv06",
+    ],
+    report = ":camera_enclosure.report.json",
+)
+
+# Geometry proof: validity, bbox, walls and bosses by ray, windows, bed fit, volume, check() rules.
+pytest_test(
+    name = "geometry_test",
+    size = "medium",
+    data = [
+        "CAD/camera_enclosure.py",
+        "params.json",
+        "test_camera_enclosure.py",
+        "//:ssot/generated/constants.json",
+        "//tools/fab:lib",
+    ],
+    paths = ["mods/penguincam/camera_enclosure/test_camera_enclosure.py"],
+    deps = ["@pypi//build123d"],
+)
+
+metadata_test(
+    name = "metadata_test",
+    size = "small",
+)

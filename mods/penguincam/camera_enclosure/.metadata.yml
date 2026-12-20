@@ -1,0 +1,24 @@
+# GENERATED from ssot/ by just ssot-render; do not hand-edit. Source: mods/penguincam/camera_enclosure/mod.dhall
+'cad':
+  - 'CAD/camera_enclosure.py'
+  - 'CAD/camera_enclosure.step'
+'creator': 'penguincam'
+'description': "Proposal, not printed: a parametric ASA body for a Raspberry Pi 5 with the Active Cooler and an Arducam IMX462 USB3 camera, sized from the Raspberry Pi 5 mechanical drawing and the Arducam B0496 datasheet. The lid, gasket, camera bracket, hood and thermal check are open."
+'docs':
+  - 'docs/status.md'
+'dxf': []
+'images': []
+'materials':
+  - 'ASA'
+'mod_version': 2
+'printers':
+  - 'u1'
+  - 'sv06'
+'process':
+  - 'fdm'
+'slug': 'camera_enclosure'
+'stls':
+  - 'STLs/camera_enclosure.stl'
+'threemf':
+  - "3MF/camera_enclosure.3mf"
+'title': "Camera enclosure body (proposal)"
